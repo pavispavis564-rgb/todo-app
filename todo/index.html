@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate ToDo Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="toast" id="toast"></div>
+
+<!-- AUTH SECTION -->
+<div class="auth-box" id="authBox">
+  <h2 id="authTitle">Login</h2>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="handleAuth()">Login</button>
+  <div class="switch" onclick="toggleAuth()">Don't have account? Register</div>
+</div>
+
+<!-- TODO APP -->
+<div class="container" id="appContainer">
+  <button class="logout" onclick="logout()">Logout</button>
+
+  <h2>Ultimate ToDo Pro</h2>
+
+  <textarea id="taskInput" placeholder="Type task..."></textarea>
+  <input type="datetime-local" id="dueDate">
+
+  <select id="priority">
+    <option value="low">Low</option>
+    <option value="medium">Medium</option>
+    <option value="high">High</option>
+  </select>
+
+  <button onclick="addTask()">Add Task</button>
+
+  <div class="progress">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <div class="badge" id="achievement"></div>
+  <ul id="taskList"></ul>
+  <div class="calendar" id="calendarView"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
